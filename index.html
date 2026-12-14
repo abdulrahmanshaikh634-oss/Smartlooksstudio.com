@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Looks Studio | Premium Barbershop in Chembur, Mumbai</title>
+<meta name="description" content="Smart Looks Studio in Chembur West, Mumbai. Precision haircuts, modern fades, beard styling and personalised grooming. Book your appointment on WhatsApp.">
+<meta name="theme-color" content="#121212">
+<meta property="og:title" content="Smart Looks Studio | Your Style. Your Identity.">
+<meta property="og:description" content="Professional grooming, precision haircuts and personalised style in Chembur, Mumbai.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "Smart Looks Studio",
+  "telephone": "+919082420271",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "3W37+M25, Narayan Gajanan Acharya Marg, Postal Colony, Chembur West",
+    "addressLocality": "Mumbai",
+    "addressRegion": "Maharashtra",
+    "postalCode": "400043",
+    "addressCountry": "IN"
+  }
+}
+</script>
+
+<style>
+:root{
+  --bg:#121212;          /* matte black */
+  --surface:#1a1917;
+  --surface-2:#22201d;
+  --line:rgba(217,195,160,.2);
+  --gold:#d9c3a0;        /* champagne gold */
+  --gold-deep:#b79c6c;
+  --ivory:#f6f2ea;
+  --muted:#a9a396;
+  --radius-lg:28px;
+  --radius-md:18px;
+  --radius-sm:999px;
+  --display:"Bodoni Moda",Georgia,"Times New Roman",serif;
+  --body:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ivory);font-family:var(--body);font-size:17px;line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+section{padding:clamp(72px,10vw,128px) 0;scroll-margin-top:72px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--gold);color:#121212;padding:10px 16px;border-radius:8px;z-index:200}
+.skip:focus{left:8px}
+
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;letter-spacing:.01em}
+h2{font-size:clamp(2rem,5vw,3.4rem);text-transform:uppercase;max-width:16ch}
+h3{font-size:1.45rem}
+.lede{color:var(--muted);max-width:56ch;margin-top:18px}
+.head{margin-bottom:clamp(36px,6vw,64px)}
+.gold{color:var(--gold)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:var(--radius-sm);font:600 .85rem/1 var(--body);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;cursor:pointer;border:1px solid var(--gold);transition:background .25s,color .25s,transform .25s,border-color .25s}
+.btn-gold{background:var(--gold);color:#121212}
+.btn-gold:hover{background:var(--ivory);border-color:var(--ivory)}
+.btn-ghost{background:transparent;color:var(--ivory)}
+.btn-ghost:hover{background:rgba(217,195,160,.12)}
+.btn-sm{min-height:42px;padding:0 20px;font-size:.75rem}
+.btn:active{transform:translateY(1px)}
+
+/* glass */
+.glass{background:rgba(255,255,255,.045);border:1px solid var(--line);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2)}
+
+/* nav */
+.nav{position:fixed;inset:12px 0 auto 0;z-index:100}
+.nav-in{width:min(1180px,94vw);margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 14px 10px 22px;border-radius:var(--radius-sm);background:rgba(18,18,18,.55);border:1px solid var(--line);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.logo{font-family:var(--display);font-weight:700;letter-spacing:.14em;font-size:1rem;text-decoration:none;white-space:nowrap}
+.logo span{color:var(--gold)}
+.links{display:flex;gap:26px;list-style:none}
+.links a{text-decoration:none;font-size:.9rem;color:var(--muted);transition:color .2s}
+.links a:hover{color:var(--gold)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--ivory);width:44px;height:44px;border-radius:50%;cursor:pointer}
+@media(max-width:960px){
+  .links{position:absolute;top:calc(100% + 10px);left:3vw;right:3vw;flex-direction:column;gap:0;padding:10px 22px;border-radius:var(--radius-md);background:rgba(18,18,18,.92);border:1px solid var(--line);backdrop-filter:blur(18px);display:none}
+  .links.open{display:flex}
+  .links a{display:block;padding:14px 0;font-size:1rem;border-bottom:1px solid rgba(217,195,160,.08)}
+  .links li:last-child a{border:0}
+  .menu-btn{display:inline-flex;align-items:center;justify-content:center}
+  .nav .btn-book{display:none}
+}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:130px 0 90px;overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:0;z-index:-2;background:
+  radial-gradient(60% 55% at 78% 38%,rgba(217,195,160,.22),transparent 70%),
+  radial-gradient(40% 40% at 10% 100%,rgba(183,156,108,.12),transparent 70%),
+  var(--bg);background-size:cover;background-position:center}
+.hero.has-img .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,18,18,.92) 0%,rgba(18,18,18,.65) 55%,rgba(18,18,18,.35) 100%),linear-gradient(0deg,var(--bg),transparent 35%)}
+.hero-art{position:absolute;right:max(2vw,-40px);top:50%;transform:translateY(-46%);width:min(620px,60vw);color:var(--gold);opacity:.55;z-index:-1}
+.hero.has-img .hero-art{display:none}
+.hero h1{font-size:clamp(2.7rem,8.4vw,6.4rem);text-transform:uppercase;max-width:11ch}
+.hero p.sub{max-width:46ch;margin-top:26px;font-size:1.12rem;color:#d8d3c7}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
+.badge{display:inline-flex;align-items:center;gap:10px;margin-top:44px;padding:10px 18px;border-radius:var(--radius-sm);font-size:.78rem;font-weight:600;letter-spacing:.14em}
+.badge .stars{color:var(--gold);letter-spacing:.2em}
+@media(max-width:700px){.hero-art{opacity:.22;width:110vw;right:-30vw}}
+@media(prefers-reduced-motion:no-preference){
+  .hero .rise{opacity:0;transform:translateY(22px);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+  .hero .rise:nth-child(2){animation-delay:.12s}.hero .rise:nth-child(3){animation-delay:.24s}.hero .rise:nth-child(4){animation-delay:.36s}
+  .hero-art{animation:drift 14s ease-in-out infinite alternate}
+}
+@keyframes rise{to{opacity:1;transform:none}}
+@keyframes drift{from{transform:translateY(-46%) rotate(-2deg)}to{transform:translateY(-49%) rotate(2deg)}}
+
+/* image slots */
+.slot{position:relative;overflow:hidden;background:linear-gradient(145deg,#26231f,#161513);display:flex;align-items:flex-end}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slot .ph{position:absolute;inset:0;display:grid;place-items:center;color:rgba(217,195,160,.35)}
+.slot .ph svg{width:56px;height:56px}
+.slot .art{position:absolute;inset:0;width:100%;height:100%}
+.slot .cap{position:relative;z-index:1;width:100%;padding:18px 20px;background:linear-gradient(0deg,rgba(0,0,0,.7),transparent);font-size:.85rem;letter-spacing:.06em}
+
+/* about */
+.about{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,6vw,80px);align-items:center}
+.about .slot{aspect-ratio:4/5;border-radius:var(--radius-lg);border:1px solid var(--line)}
+.about p{color:var(--muted);margin-top:22px;max-width:52ch}
+.about .sig{margin-top:30px;font-family:var(--display);font-size:1.2rem;color:var(--gold)}
+@media(max-width:860px){.about{grid-template-columns:1fr}.about .slot{aspect-ratio:4/3}}
+
+/* services bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.card{position:relative;display:flex;flex-direction:column;gap:14px;padding:30px;border-radius:var(--radius-lg);background:var(--surface);border:1px solid var(--line);overflow:hidden;transition:border-color .3s,transform .3s}
+.card:hover{border-color:rgba(217,195,160,.55)}
+.card .ico{width:44px;height:44px;color:var(--gold)}
+.card p{color:var(--muted);font-size:.98rem}
+.card .foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:18px}
+.price{font-size:.85rem;color:var(--gold);letter-spacing:.06em}
+.s-0{grid-column:span 4}.s-1{grid-column:span 2}.s-2{grid-column:span 2}.s-3{grid-column:span 4}.s-4{grid-column:span 3}.s-5{grid-column:span 3}
+.s-0,.s-3{background:linear-gradient(135deg,var(--surface-2),var(--surface))}
+.card .photo{height:170px;border-radius:var(--radius-md);margin:-6px -6px 4px;border:1px solid var(--line)}
+@media(max-width:900px){.s-0,.s-1,.s-2,.s-3,.s-4,.s-5{grid-column:span 6}.s-1,.s-2,.s-4,.s-5{grid-column:span 3}}
+@media(max-width:620px){.bento>*{grid-column:span 6!important}.card{padding:26px}}
+
+/* barbers */
+.team{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.barber{border-radius:var(--radius-lg);overflow:hidden;display:grid;grid-template-columns:.9fr 1.1fr;min-height:320px}
+.barber .slot{min-height:260px}
+.barber .mono{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--display);font-size:6rem;color:rgba(217,195,160,.4)}
+.barber .info{padding:30px;display:flex;flex-direction:column;gap:12px;justify-content:center}
+.barber .role{color:var(--gold);font-size:.9rem}
+.barber p{color:var(--muted);font-size:.98rem}
+@media(max-width:980px){.team{grid-template-columns:1fr}}
+@media(max-width:520px){.barber{grid-template-columns:1fr}.barber .slot{min-height:220px}}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.why .card{background:rgba(255,255,255,.04)}
+@media(max-width:980px){.why{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.why{grid-template-columns:1fr}}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:14px}
+.gallery .slot{border-radius:var(--radius-md);border:1px solid var(--line)}
+.gallery .g-0{grid-column:span 2;grid-row:span 2}
+@media(max-width:760px){.gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:180px}.gallery .g-0{grid-column:span 2;grid-row:span 1}}
+
+/* reviews */
+.rating{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:26px}
+.rating .big{font-family:var(--display);font-size:3.6rem;line-height:1;color:var(--gold)}
+.rating .stars{color:var(--gold);letter-spacing:.25em}
+.rating small{display:block;color:var(--muted)}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.review{padding:30px;border-radius:var(--radius-lg);display:flex;flex-direction:column;gap:18px}
+.review blockquote{font-family:var(--display);font-size:1.25rem;line-height:1.45}
+.review .src{color:var(--muted);font-size:.82rem}
+.reviews-cta{margin-top:30px}
+@media(max-width:980px){.reviews{grid-template-columns:1fr}}
+
+/* booking */
+.book{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,80px);align-items:start}
+.form{padding:clamp(24px,4vw,40px);border-radius:var(--radius-lg)}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.full{grid-column:1/-1}
+label{font-size:.85rem;color:var(--muted)}
+input,select{width:100%;min-height:52px;padding:0 16px;border-radius:14px;background:rgba(18,18,18,.7);border:1px solid var(--line);color:var(--ivory);font:inherit;font-size:1rem;color-scheme:dark}
+input:focus,select:focus{outline:2px solid var(--gold);outline-offset:1px}
+input[aria-invalid="true"]{border-color:#e08a7a}
+.err{color:#f0a496;font-size:.82rem;min-height:1em}
+.form .btn{width:100%;margin-top:22px}
+.or{display:flex;align-items:center;gap:14px;color:var(--muted);font-size:.82rem;margin:18px 0}
+.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
+#status{margin-top:18px;padding:14px 16px;border-radius:14px;border:1px solid var(--line);font-size:.92rem;color:var(--ivory);display:none}
+#status.show{display:block}
+.note{color:var(--muted);font-size:.85rem;margin-top:16px}
+@media(max-width:900px){.book{grid-template-columns:1fr}}
+@media(max-width:520px){.fields{grid-template-columns:1fr}}
+
+/* contact */
+.contact{display:grid;grid-template-columns:.95fr 1.05fr;gap:20px}
+.info-card{padding:clamp(26px,4vw,40px);border-radius:var(--radius-lg);display:flex;flex-direction:column;gap:22px}
+.info-card dt{color:var(--gold);font-size:.85rem;margin-bottom:4px}
+.info-card dd{color:#d8d3c7}
+.info-card a.tel{text-decoration:none}
+.info-card .cta{margin-top:6px}
+.map{border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--line);min-height:420px}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;filter:grayscale(.55) contrast(1.05) brightness(.9)}
+.hours-t{width:100%;border-collapse:collapse;font-size:.95rem}
+.hours-t td{padding:6px 0;border-bottom:1px solid rgba(217,195,160,.08)}
+.hours-t tr.today td{color:var(--gold)}
+.hours-t td:last-child{text-align:right}
+@media(max-width:900px){.contact{grid-template-columns:1fr}}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:64px 0 120px;background:#0e0e0e}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1.2fr;gap:40px}
+footer h4{font-family:var(--display);font-weight:500;font-size:1.05rem;color:var(--gold);margin-bottom:14px}
+footer ul{list-style:none;display:grid;gap:8px}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--gold)}
+footer p{color:var(--muted);font-size:.95rem}
+.copy{margin-top:48px;padding-top:24px;border-top:1px solid rgba(217,195,160,.12);color:var(--muted);font-size:.85rem}
+.soon{color:var(--muted)}
+@media(max-width:800px){.foot-grid{grid-template-columns:1fr}}
+
+/* mobile action bar */
+.bar{position:fixed;left:10px;right:10px;bottom:10px;z-index:90;display:none;gap:8px;padding:8px;border-radius:var(--radius-sm);background:rgba(18,18,18,.78);border:1px solid var(--line);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.bar .btn{flex:1;min-height:46px;padding:0 10px;font-size:.72rem;letter-spacing:.08em}
+@media(max-width:760px){.bar{display:flex}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <nav class="nav-in" aria-label="Main">
+    <a class="logo" href="#top" aria-label="Smart Looks Studio home">SMART <span>LOOKS</span> STUDIO</a>
+    <ul class="links" id="links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#barbers">Barbers</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-gold btn-sm btn-book" href="#book">Book now</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="links" aria-label="Open menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
+  </nav>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top" style="padding-top:130px">
+  <div class="hero-bg" id="heroBg"></div>
+  <svg class="hero-art" viewBox="0 0 400 400" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M200 208 L318 28 L328 36 L216 224 Z"/>
+    <path d="M200 208 L82 28 L72 36 L184 224 Z"/>
+    <path d="M186 224 L146 290"/><path d="M214 224 L254 290"/>
+    <circle cx="200" cy="216" r="6"/>
+    <circle cx="128" cy="322" r="38"/><circle cx="272" cy="322" r="38"/>
+    <path d="M318 28 L300 62 M82 28 L100 62" opacity=".6"/>
+  </svg>
+  <div class="wrap">
+    <h1 class="rise">Look sharp. Feel confident.</h1>
+    <p class="sub rise">Experience professional grooming, precision haircuts, and personalized style at Smart Looks Studio, Chembur.</p>
+    <div class="cta rise">
+      <a class="btn btn-gold" href="#book">Book your appointment</a>
+      <a class="btn btn-ghost" href="#services">Explore our services</a>
+    </div>
+    <div class="badge glass rise" aria-label="Google rating"><span class="stars" aria-hidden="true">★★★★★</span><span data-rating-badge></span></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <h2>Where style meets precision.</h2>
+      <p>Welcome to Smart Looks Studio, your destination for professional grooming in Chembur, Mumbai. Our focus is on precision, personal style, and a comfortable salon experience. Whether you prefer a classic haircut or a modern fade, our team is here to help you find your look.</p>
+      <p class="sig">Your style. Your identity.</p>
+    </div>
+    <div class="slot" id="aboutImg"></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="head">
+      <h2>Our services</h2>
+      <p class="lede">Choose a service and send your booking request. The studio will confirm your slot and price.</p>
+    </div>
+    <div class="bento" id="serviceGrid"></div>
+  </div>
+</section>
+
+<!-- BARBERS -->
+<section id="barbers">
+  <div class="wrap">
+    <div class="head">
+      <h2>Meet your style experts.</h2>
+      <p class="lede">Professional service, friendly conversations, and attention to detail.</p>
+    </div>
+    <div class="team" id="team"></div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="wrap">
+    <div class="head"><h2>Why choose us?</h2></div>
+    <div class="why" id="whyGrid"></div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="head">
+      <h2>Premium gallery</h2>
+      <p class="lede">A look at the work, the tools and the studio.</p>
+    </div>
+    <div class="gallery" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="wrap">
+    <h2>Real people. Real experiences.</h2>
+    <div class="rating">
+      <span class="big" data-rating-value></span>
+      <div><span class="stars" aria-hidden="true">★★★★★</span><small data-rating-count></small></div>
+    </div>
+    <div class="reviews" id="reviewGrid"></div>
+    <div class="reviews-cta" id="reviewCta"></div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="book">
+  <div class="wrap book">
+    <div>
+      <h2>Book an appointment</h2>
+      <p class="lede">Fill in your preferred details and send them to the studio on WhatsApp. Your appointment is confirmed only after Smart Looks Studio replies to you.</p>
+      <p class="note">Prefer to talk? Call <a class="gold" id="bookTel" href="#"></a>.</p>
+    </div>
+    <form class="form glass" id="bookForm" novalidate>
+      <div class="fields">
+        <div class="field full">
+          <label for="f-name">Customer name</label>
+          <input id="f-name" name="name" autocomplete="name" required>
+          <span class="err" id="e-name"></span>
+        </div>
+        <div class="field full">
+          <label for="f-phone">Phone number</label>
+          <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile number" required>
+          <span class="err" id="e-phone"></span>
+        </div>
+        <div class="field full">
+          <label for="f-service">Select service</label>
+          <select id="f-service" name="service" required></select>
+          <span class="err" id="e-service"></span>
+        </div>
+        <div class="field full">
+          <label for="f-barber">Preferred barber</label>
+          <select id="f-barber" name="barber"></select>
+        </div>
+        <div class="field">
+          <label for="f-date">Preferred date</label>
+          <input id="f-date" name="date" type="date" required>
+          <span class="err" id="e-date"></span>
+        </div>
+        <div class="field">
+          <label for="f-time">Preferred time</label>
+          <input id="f-time" name="time" type="time" required>
+          <span class="err" id="e-time"></span>
+        </div>
+      </div>
+      <button class="btn btn-gold" type="submit">Book now</button>
+      <div class="or">or</div>
+      <a class="btn btn-ghost" id="waDirect" href="#" target="_blank" rel="noopener" style="width:100%">Chat on WhatsApp</a>
+      <div id="status" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="head"><h2>Visit Smart Looks Studio.</h2></div>
+    <div class="contact">
+      <div class="info-card glass">
+        <h3>SMART LOOKS STUDIO</h3>
+        <dl style="display:grid;gap:20px">
+          <div><dt>Address</dt><dd data-address></dd></div>
+          <div><dt>Phone</dt><dd><a class="tel" data-tel></a></dd></div>
+          <div><dt>Business hours</dt><dd id="hours"></dd></div>
+        </dl>
+        <div class="cta">
+          <a class="btn btn-gold btn-sm" data-call href="#">Call now</a>
+          <a class="btn btn-ghost btn-sm" data-wa target="_blank" rel="noopener" href="#">WhatsApp us</a>
+          <a class="btn btn-ghost btn-sm" data-dir target="_blank" rel="noopener" href="#">Get directions</a>
+        </div>
+      </div>
+      <div class="map"><iframe id="mapFrame" title="Smart Looks Studio on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top">SMART <span>LOOKS</span> STUDIO</a>
+        <p style="margin-top:14px">Your style. Your identity.</p>
+        <div style="margin-top:20px"><a class="btn btn-gold btn-sm" data-wa target="_blank" rel="noopener" href="#">Book on WhatsApp</a></div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#barbers">Barbers</a></li>
+          <li><a href="#gallery">Gallery</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#book">Book</a></li><li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Find us</h4>
+        <p data-address></p>
+        <p style="margin-top:10px"><a data-tel></a></p>
+        <p style="margin-top:10px" id="insta"></p>
+      </div>
+    </div>
+    <p class="copy">© 2026 Smart Looks Studio. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="bar" aria-label="Quick actions">
+  <a class="btn btn-ghost" data-call href="#">Call</a>
+  <a class="btn btn-gold" href="#book">Book now</a>
+  <a class="btn btn-ghost" data-wa target="_blank" rel="noopener" href="#">WhatsApp</a>
+</div>
+
+<script>
+/* ================================================================
+   EDIT HERE: every business detail on the site comes from CONFIG.
+   ================================================================ */
+const CONFIG = {
+  name: "Smart Looks Studio",
+  phoneDisplay: "+91 90824 20271",
+  phoneTel: "+919082420271",
+  whatsapp: "919082420271",
+  address: "3W37+M25, Narayan Gajanan Acharya Marg, Chembur West, Postal Colony, Chembur, Mumbai, Maharashtra 400043",
+  mapQuery: "3W37+M25 Chembur West Mumbai",   // VERIFY the pin on Google Maps before publishing
+  rating: { value: "5.0", outOf: "5", count: 20 }, // supplied business information
+  googleProfileUrl: "",   // paste the verified Google Business Profile link; button stays hidden while empty
+  instagramUrl: "",       // paste when the account exists
+  closingTime: "10:00 PM",
+  // Add verified hours to show a table, e.g. [{day:"Monday", time:"10:00 AM – 10:00 PM"}, ...]
+  // Set hoursVerified:true only after checking; today's row is highlighted only then.
+  hours: [],
+  hoursVerified: false,
+  bookingEndpoint: "",    // optional: URL that accepts a JSON POST. Leave empty to book via WhatsApp.
+  images: { hero: "", about: "", kaif: "", faizaan: "" }, // paths or URLs; use licensed or the salon's own photos
+  services: [
+    { name: "Classic Haircut",       desc: "A clean, timeless cut shaped to your face and preferred style.", price: "", icon: "scissors", art: "scissors", image: "" },
+    { name: "Modern Fade",           desc: "Skin, low, mid or high fades blended with precision.",         price: "", icon: "fade",     art: "clipper", image: "" },
+    { name: "Beard Styling",         desc: "Shaping and detailing for a sharp, well-kept beard.",          price: "", icon: "beard",    art: "beard", image: "" },
+    { name: "Haircut + Beard Combo", desc: "Haircut and beard styling together in one visit.",             price: "", icon: "combo",    art: "tools", image: "" },
+    { name: "Hair Styling",          desc: "Finishing and styling for everyday or special occasions.",     price: "", icon: "comb",     art: "comb", image: "" },
+    { name: "Premium Grooming",      desc: "A complete grooming experience. Ask the studio what's included.", price: "", icon: "diamond", art: "razor", image: "" }
+  ],
+  barbers: [
+    { name: "Kaif",     role: "Barber", text: "Professional service, friendly conversations, and attention to detail.", image: "" },
+    { name: "Faizaan",  role: "Barber", text: "Professional service, friendly conversations, and attention to detail.", image: "" }
+  ],
+  why: [
+    { icon: "scissors", title: "Precision cuts",         text: "Haircuts tailored to your preferred style." },
+    { icon: "fade",     title: "Professional team",      text: "Friendly, professional service with attention to detail." },
+    { icon: "comb",     title: "Personalized grooming",  text: "Find a look that suits your individual preferences." },
+    { icon: "diamond",  title: "Customer satisfaction",  text: "A welcoming experience focused on customer comfort." }
+  ],
+  gallery: [
+    { label: "Modern hairstyles",       art: "head", src: "" },
+    { label: "Skin fades",              art: "clipper", src: "" },
+    { label: "Beard styling",           art: "beard", src: "" },
+    { label: "Professional barber tools", art: "tools", src: "" },
+    { label: "Stylish salon interiors", art: "chair", src: "" }
+  ],
+  reviews: [ // exact supplied excerpts
+    "Best for haircut Kaif and Faizaan are the very professional and friendly",
+    "I had an amazing experience at this salon and will definitely be returning.",
+    "Staffs are very Professional and Polite..."
+  ]
+};
+
+/* ---------- helpers ---------- */
+const $ = (s, r=document) => r.querySelector(s);
+const $$ = (s, r=document) => [...r.querySelectorAll(s)];
+const ICONS = {
+  scissors:'<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1 20 20M8.1 15.9 20 4"/>',
+  fade:'<path d="M4 20v-6M9 20V10M14 20V6M19 20V3"/>',
+  beard:'<path d="M5 7c0 9 3 13 7 13s7-4 7-13"/><path d="M8.5 13.5c1.2.9 2.2 1.2 3.5 1.2s2.3-.3 3.5-1.2"/><path d="M5 7c2-3 12-3 14 0"/>',
+  combo:'<circle cx="9" cy="12" r="6"/><circle cx="15" cy="12" r="6"/>',
+  comb:'<path d="M3 7h18v4H3zM6 11v6M9 11v6M12 11v6M15 11v6M18 11v6"/>',
+  diamond:'<path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20"/>'
+};
+const icon = (n, cls="ico") => `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n]||ICONS.scissors}</svg>`;
+const camera = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="3"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>';
+
+/* Original line-art illustrations, used until real photos are added to CONFIG */
+const ART = {
+  scissors:'<path d="M200 150 L296 36 L304 42 L212 162Z"/><path d="M200 150 L104 36 L96 42 L188 162Z"/><path d="M188 162 L156 214"/><path d="M212 162 L244 214"/><circle cx="200" cy="156" r="5"/><circle cx="142" cy="238" r="28"/><circle cx="258" cy="238" r="28"/>',
+  clipper:'<rect x="160" y="34" width="80" height="170" rx="30"/><path d="M168 204h64v18h-64z"/><path d="M176 204v18M188 204v18M200 204v18M212 204v18M224 204v18"/><circle cx="200" cy="84" r="9"/><path d="M180 128h40M180 146h40"/>',
+  head:'<path d="M142 236c0-36-10-52-10-92 0-52 34-88 80-88 40 0 66 28 66 64l14 32-14 6 4 22c0 18-14 26-30 28v28"/><path d="M134 128c0-44 32-76 78-76 34 0 58 20 64 54" stroke-width="3"/><path d="M136 140h16M138 156h12M142 172h8" stroke-dasharray="3 5"/><path d="M168 98c14-8 34-10 52-4" opacity=".6"/><path d="M200 236h60"/>',
+  beard:'<path d="M140 120c0-52 28-76 60-76s60 24 60 76c0 66-25 110-60 122-35-12-60-56-60-122Z"/><path d="M140 134c2 52 24 94 60 108 36-14 58-56 60-108-14 26-34 34-60 34s-46-8-60-34Z" fill="#d9c3a0" fill-opacity=".14"/><path d="M174 168c14-10 38-10 52 0"/><circle cx="176" cy="112" r="3"/><circle cx="224" cy="112" r="3"/><path d="M200 116v22"/>',
+  tools:'<g transform="rotate(-16 200 130)"><rect x="96" y="112" width="156" height="20" rx="4"/><rect x="246" y="106" width="76" height="32" rx="14"/><circle cx="262" cy="122" r="4"/></g><rect x="96" y="212" width="208" height="26" rx="5"/><path d="M110 238v22M126 238v22M142 238v22M158 238v22M174 238v22M190 238v22M206 238v22M222 238v22M238 238v22M254 238v22M270 238v22M286 238v22"/>',
+  razor:'<g transform="rotate(-20 200 150)"><path d="M92 126h178l8 16-8 16H92z"/><path d="M104 142h150" opacity=".5"/><rect x="270" y="130" width="62" height="24" rx="11"/><circle cx="276" cy="142" r="4"/></g>',
+  comb:'<rect x="76" y="104" width="248" height="46" rx="8"/><path d="M96 150v60M116 150v60M136 150v60M156 150v60M176 150v60M196 150v60M216 150v60M236 150v60M256 150v60M276 150v60M296 150v60"/><path d="M92 127h216" opacity=".45"/>',
+  chair:'<path d="M104 250V112a96 96 0 0 1 192 0v138" opacity=".35"/><rect x="164" y="64" width="72" height="92" rx="22"/><rect x="178" y="40" width="44" height="26" rx="10"/><path d="M148 160h104a10 10 0 0 1 10 10v14H138v-14a10 10 0 0 1 10-10Z"/><path d="M148 160v-24h-22M252 160v-24h22"/><rect x="192" y="184" width="16" height="42" rx="3"/><path d="M158 252h84M170 252l10-26h40l10 26"/>'
+};
+let artId = 0;
+const art = k => { const id = "ag" + (artId++); return `<svg class="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="${id}" cx="50%" cy="42%" r="70%"><stop offset="0" stop-color="#d9c3a0" stop-opacity=".24"/><stop offset="1" stop-color="#d9c3a0" stop-opacity="0"/></radialGradient></defs><rect width="400" height="300" fill="url(#${id})"/><g fill="none" stroke="#d9c3a0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ART[k]}</g></svg>`; };
+const waLink = (text) => `https://wa.me/${CONFIG.whatsapp}` + (text ? `?text=${encodeURIComponent(text)}` : "");
+const slot = (src, alt, caption="", kind="") => `${kind && !src ? art(kind) : `<div class="ph">${camera}</div>`}${src?`<img src="${src}" alt="${alt}" loading="lazy" decoding="async">`:""}${caption?`<span class="cap">${caption}</span>`:""}`;
+
+/* ---------- bind business info ---------- */
+$$("[data-tel]").forEach(a => { a.textContent = CONFIG.phoneDisplay; a.href = "tel:" + CONFIG.phoneTel; });
+$$("[data-call]").forEach(a => a.href = "tel:" + CONFIG.phoneTel);
+$$("[data-wa]").forEach(a => a.href = waLink("Hello Smart Looks Studio, I'd like to book an appointment."));
+$$("[data-address]").forEach(e => e.textContent = CONFIG.address);
+$$("[data-dir]").forEach(a => a.href = "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(CONFIG.mapQuery));
+$("#mapFrame").src = "https://www.google.com/maps?q=" + encodeURIComponent(CONFIG.mapQuery) + "&output=embed";
+$("#waDirect").href = waLink("Hello Smart Looks Studio, I'd like to book an appointment.");
+const bt = $("#bookTel"); bt.textContent = CONFIG.phoneDisplay; bt.href = "tel:" + CONFIG.phoneTel;
+
+const R = CONFIG.rating;
+$("[data-rating-badge]").textContent = `${R.value} GOOGLE RATING`;
+$("[data-rating-value]").textContent = `${R.value}/${R.outOf}`;
+$("[data-rating-count]").textContent = `Based on ${R.count} Google reviews`;
+
+/* hero / about images */
+if (CONFIG.images.hero) {
+  $("#heroBg").style.backgroundImage = `url("${CONFIG.images.hero}")`;
+  $(".hero").classList.add("has-img");
+}
+$("#aboutImg").innerHTML = slot(CONFIG.images.about, "Inside Smart Looks Studio", "Smart Looks Studio, Chembur", "chair");
+
+/* services */
+$("#serviceGrid").innerHTML = CONFIG.services.map((s,i) => `
+  <article class="card s-${i} ${s.image?"has-photo":""}">
+    <div class="slot photo">${slot(s.image, s.name, "", s.art)}</div>
+    <h3>${s.name}</h3>
+    <p>${s.desc}</p>
+    <div class="foot">
+      <span class="price">${s.price ? s.price : "Contact for Pricing"}</span>
+      <a class="btn btn-ghost btn-sm" href="#book" data-service="${s.name}">Book now</a>
+    </div>
+  </article>`).join("");
+
+/* barbers */
+$("#team").innerHTML = CONFIG.barbers.map(b => `
+  <article class="barber glass">
+    <div class="slot">${b.image ? `<img src="${b.image}" alt="${b.name}, barber at Smart Looks Studio" loading="lazy" decoding="async">` : `<span class="mono" aria-hidden="true">${b.name[0]}</span>`}</div>
+    <div class="info">
+      <h3>${b.name}</h3>
+      <span class="role">${b.role}</span>
+      <p>${b.text}</p>
+      <div><a class="btn btn-ghost btn-sm" href="#book" data-barber="${b.name}">Book with ${b.name}</a></div>
+    </div>
+  </article>`).join("");
+
+/* why */
+$("#whyGrid").innerHTML = CONFIG.why.map(w => `
+  <article class="card glass">${icon(w.icon)}<h3>${w.title}</h3><p>${w.text}</p></article>`).join("");
+
+/* gallery */
+$("#galleryGrid").innerHTML = CONFIG.gallery.map((g,i) => `<figure class="slot g-${i}">${slot(g.src, g.label, g.label, g.art)}</figure>`).join("");
+
+/* reviews */
+$("#reviewGrid").innerHTML = CONFIG.reviews.map(t => `
+  <figure class="review glass"><blockquote>“${t}”</blockquote><figcaption class="src">Google review</figcaption></figure>`).join("");
+if (CONFIG.googleProfileUrl) {
+  $("#reviewCta").innerHTML = `<a class="btn btn-ghost" href="${CONFIG.googleProfileUrl}" target="_blank" rel="noopener">See all reviews on Google</a>`;
+}
+
+/* hours */
+(function(){
+  const el = $("#hours");
+  if (CONFIG.hours.length) {
+    const today = new Date().toLocaleDateString("en-US",{weekday:"long"});
+    el.innerHTML = `<table class="hours-t">${CONFIG.hours.map(h => `<tr class="${CONFIG.hoursVerified && h.day===today ? "today":""}"><td>${h.day}</td><td>${h.time}</td></tr>`).join("")}</table>`;
+  } else {
+    el.innerHTML = `Closes at ${CONFIG.closingTime}.<br><span style="color:var(--muted)">Please call or message to confirm opening time and availability.</span>`;
+  }
+})();
+
+/* footer instagram */
+$("#insta").innerHTML = CONFIG.instagramUrl
+  ? `<a href="${CONFIG.instagramUrl}" target="_blank" rel="noopener">Instagram</a>`
+  : `<span class="soon">Instagram coming soon</span>`;
+
+/* ---------- booking form ---------- */
+const svc = $("#f-service"), bar = $("#f-barber");
+svc.innerHTML = `<option value="">Choose a service</option>` + CONFIG.services.map(s => `<option>${s.name}</option>`).join("");
+bar.innerHTML = [...CONFIG.barbers.map(b => b.name), "Any Available"].map(n => `<option>${n}</option>`).join("");
+bar.value = "Any Available";
+const d = new Date(); d.setMinutes(d.getMinutes() - d.getTimezoneOffset());
+$("#f-date").min = d.toISOString().slice(0,10);
+
+document.addEventListener("click", e => {
+  const a = e.target.closest("[data-service],[data-barber]");
+  if (!a) return;
+  if (a.dataset.service) svc.value = a.dataset.service;
+  if (a.dataset.barber) bar.value = a.dataset.barber;
+});
+
+const f = $("#bookForm"), status = $("#status");
+const setErr = (id, msg) => { $("#e-"+id).textContent = msg; $("#f-"+id).setAttribute("aria-invalid", msg ? "true" : "false"); };
+
+f.addEventListener("submit", async e => {
+  e.preventDefault();
+  const v = Object.fromEntries(new FormData(f));
+  const digits = (v.phone||"").replace(/\D/g,"").replace(/^91(?=\d{10}$)/,"");
+  let ok = true;
+  setErr("name", v.name.trim() ? "" : (ok=false, "Enter your name."));
+  setErr("phone", /^[6-9]\d{9}$/.test(digits) ? "" : (ok=false, "Enter a valid 10-digit mobile number."));
+  setErr("service", v.service ? "" : (ok=false, "Choose a service."));
+  setErr("date", v.date ? "" : (ok=false, "Choose a date."));
+  setErr("time", v.time ? "" : (ok=false, "Choose a time."));
+  if (!ok) { $("[aria-invalid=true]")?.focus(); return; }
+
+  const prettyDate = new Date(v.date + "T00:00").toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short",year:"numeric"});
+  const [h,m] = v.time.split(":"); const hh = +h % 12 || 12;
+  const prettyTime = `${hh}:${m} ${+h >= 12 ? "PM" : "AM"}`;
+  const msg = `Hello Smart Looks Studio, I'd like to book an appointment.\nName: ${v.name.trim()}\nPhone: ${digits}\nService: ${v.service}\nBarber: ${v.barber}\nDate: ${prettyDate}\nTime: ${prettyTime}\n\nPlease confirm availability.`;
+
+  status.classList.add("show");
+  if (CONFIG.bookingEndpoint) {
+    try {
+      const r = await fetch(CONFIG.bookingEndpoint, {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({...v, phone: digits})});
+      if (!r.ok) throw new Error();
+      status.textContent = "Request sent. Your appointment is not confirmed until Smart Looks Studio contacts you.";
+      f.reset(); bar.value = "Any Available";
+      return;
+    } catch (_) { /* fall through to WhatsApp */ }
+  }
+  const url = waLink(msg);
+  status.innerHTML = `Your request is ready. Send it on WhatsApp so the studio can reply. <a class="gold" href="${url}" target="_blank" rel="noopener">Open WhatsApp</a><br>Your appointment is not confirmed until Smart Looks Studio confirms it.`;
+  window.open(url, "_blank", "noopener");
+});
+
+/* ---------- mobile menu ---------- */
+const mb = $("#menuBtn"), links = $("#links");
+mb.addEventListener("click", () => {
+  const open = links.classList.toggle("open");
+  mb.setAttribute("aria-expanded", open);
+  mb.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+});
+links.addEventListener("click", e => { if (e.target.tagName === "A") { links.classList.remove("open"); mb.setAttribute("aria-expanded","false"); } });
+</script>
+</body>
+</html>
